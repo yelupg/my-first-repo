@@ -8,3 +8,7 @@
 - 用 git 保存一次改动（commit）
 - 把改动推到 GitHub（push）
 - 以后在另一台电脑上拉下来（pull）
+
+## 第二次练习
+
+改完文件后，重复 `git add` + `git commit` + `git push` 就能一直更新 GitHub。
