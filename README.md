@@ -12,3 +12,5 @@
 ## 第二次练习
 
 改完文件后，重复 `git add` + `git commit` + `git push` 就能一直更新 GitHub。
+
+##自己终端的第一次推送
